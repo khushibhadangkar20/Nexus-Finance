@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# NexusFinance
+# Nexus Finance
 
 ### Gemini AI-Powered Personal Finance Intelligence Platform
 
