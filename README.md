@@ -4,7 +4,7 @@
 
 # NexusFinance
 
-### AI-Powered Personal Finance Intelligence Platform
+### Gemini AI-Powered Personal Finance Intelligence Platform
 
 A full-stack financial management platform that combines secure expense tracking, machine learning, and personalized investment recommendations to help users understand their financial habits and make data-driven financial decisions.
 
